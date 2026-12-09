@@ -1,1 +1,18 @@
-/* Add CSS Styling */
+.odd-element {
+    background-color: pink;
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#second-div {
+    color: blue;
+    font-size: 36px;
+}
+
+#fourth-div {
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+.adjust-font-size {
+    font-size: 24px;
+}
